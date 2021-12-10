@@ -1,1 +1,3 @@
-Welcome to the sm-doc wiki!
+# IP与设备号
+
+每个IP会产生一个设备号，请将设备号发给客服激活后即可使用
